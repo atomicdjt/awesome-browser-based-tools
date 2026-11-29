@@ -85,6 +85,7 @@ This repository is maintained as a practical discovery list, not a paid director
 
 ## Writing and Documentation
 
+- [ALink PDF to HTML](https://tools.alinkgram.com/pdf-to-html/) - Export PDF pages as a downloadable HTML viewing file with page images and selectable text.
 - [Hemingway Editor](https://hemingwayapp.com/) - Browser-based writing clarity checker.
 - [Dillinger](https://dillinger.io/) - Online Markdown editor with preview and export options. `open-source`
 - [StackEdit](https://stackedit.io/) - Browser-based Markdown editor with sync options. `open-source`
