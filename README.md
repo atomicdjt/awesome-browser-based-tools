@@ -58,6 +58,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [tldraw](https://www.tldraw.com/) - Whiteboard and drawing app built for the web. `open-source`
 - [Kapwing](https://www.kapwing.com/tools) - Collection of browser-based media editing tools for creators.
 - [EzGIF](https://ezgif.com/) - Long-running web toolkit for GIF editing, conversion, resizing, cropping, and optimization.
+- [ThumbsPhoto](https://thumbsphoto.com/) - Photo tools that process files in the browser: background removal, compression, resizing, conversion, cropping, upscaling, and image to text. `local-first` `privacy-first` `pwa`
 
 ## Developer Utilities
 
@@ -90,6 +91,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [StackEdit](https://stackedit.io/) - Browser-based Markdown editor with sync options. `open-source`
 - [Carbon](https://carbon.now.sh/) - Create and export beautiful code screenshots.
 - [Shields.io](https://shields.io/) - Generate badges for GitHub READMEs, docs, and project pages. `open-source`
+- [ThumbsPDF](https://thumbspdf.com/) - PDF tools that process files in the browser: merge, compress, split, sign, redact, OCR, translate, and Office conversions. `local-first` `privacy-first` `pwa`
 
 ## Data, Security, and Diagnostics
 
