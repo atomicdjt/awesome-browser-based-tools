@@ -71,6 +71,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Mermaid Live Editor](https://mermaid.live/) - Create and preview Mermaid diagrams directly in the browser. `open-source`
 - [Crontab Guru](https://crontab.guru/) - Human-readable editor and explainer for cron schedules.
 - [JSON Editor Online](https://jsoneditoronline.org/) - View, format, compare, and edit JSON documents in the browser.
+- [Toolkit](https://abel0x.github.io/toolkit/) - Developer utilities for JSON, encoding, hashing, JWTs, regex, CSS, images, and PDFs that process input locally and keep working offline after the first visit. `local-first` `open-source` `privacy-first` `pwa`
 
 ## Design and Creative Tools
 
