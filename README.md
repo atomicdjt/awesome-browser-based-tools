@@ -100,6 +100,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [DNS Checker](https://dnschecker.org/) - Global DNS propagation and lookup utility.
 - [Webhook.site](https://webhook.site/) - Inspect incoming webhooks, HTTP requests, and callbacks.
 - [ReactionMetric](https://reactionmetric.com/) - Test reaction time and mouse double-click input directly in a browser.
+- [HealthVietnam Tools](https://healthvietnam.com/en/tools) - Browser-based suite of 41 free clinical, metabolic, and nutrition calculators across 8 languages without signup. `privacy-first`
 
 ## Tool Directories and Discovery
 
