@@ -78,6 +78,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Penpot](https://penpot.app/) - Open-source design and prototyping platform for teams. `open-source`
 - [Canva](https://www.canva.com/) - Browser-based design tool for presentations, social graphics, and marketing assets.
 - [Coolors](https://coolors.co/) - Color palette generator for designers and creators.
+- [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) - Check WCAG 2.1/2.2 text contrast over semi-transparent scrims, 6-platform social crop safe zones, and zero-CLS HTML5 video poster snippets locally in the browser. `local-first` `privacy-first`
 - [CSS Gradient](https://cssgradient.io/) - Visual CSS gradient generator with copy-ready output.
 - [Haikei](https://haikei.app/) - Generate SVG backgrounds, blobs, waves, and other visual assets.
 - [Iconify](https://icon-sets.iconify.design/) - Search thousands of icon sets from one browser interface. `open-source`
