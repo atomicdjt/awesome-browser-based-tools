@@ -58,6 +58,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [tldraw](https://www.tldraw.com/) - Whiteboard and drawing app built for the web. `open-source`
 - [Kapwing](https://www.kapwing.com/tools) - Collection of browser-based media editing tools for creators.
 - [EzGIF](https://ezgif.com/) - Long-running web toolkit for GIF editing, conversion, resizing, cropping, and optimization.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WebAssembly audio pitch (±12 st, -31.77 ct 432 Hz) and pitch-locked BPM (0.50x–2.00x) studio with A/B loops and WAV/MP3 export. `local-first` `privacy-first`
 
 ## Developer Utilities
 
