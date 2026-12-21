@@ -83,6 +83,8 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Iconify](https://icon-sets.iconify.design/) - Search thousands of icon sets from one browser interface. `open-source`
 - [Heroicons](https://heroicons.com/) - Beautiful hand-crafted SVG icons by the Tailwind CSS team. `open-source`
 
+- [Free Bubble Letters](https://freebubbleletters.org/) - Generate printable outline letters from text and export them as PDF or SVG. `local-first`
+
 ## Writing and Documentation
 
 - [Hemingway Editor](https://hemingwayapp.com/) - Browser-based writing clarity checker.
